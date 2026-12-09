@@ -1,0 +1,351 @@
+trial,attack,detected,latency_s,flagged_before_attack
+0,burst+oversized,True,5,False
+0,burst only,True,5,False
+0,oversized only,True,5,False
+0,moderate flood,True,35,False
+0,low and slow x2,False,,False
+0,slow ramp,True,105,False
+0,device goes silent,False,,False
+1,burst+oversized,True,5,False
+1,burst only,True,5,False
+1,oversized only,True,5,False
+1,moderate flood,True,5,False
+1,low and slow x2,True,10,False
+1,slow ramp,True,105,False
+1,device goes silent,False,,False
+2,burst+oversized,True,5,False
+2,burst only,True,5,False
+2,oversized only,True,5,False
+2,moderate flood,True,40,False
+2,low and slow x2,False,,False
+2,slow ramp,True,105,False
+2,device goes silent,False,,False
+3,burst+oversized,True,5,False
+3,burst only,True,5,False
+3,oversized only,True,5,False
+3,moderate flood,True,5,False
+3,low and slow x2,True,5,False
+3,slow ramp,True,105,False
+3,device goes silent,False,,False
+4,burst+oversized,True,5,False
+4,burst only,True,5,False
+4,oversized only,True,5,False
+4,moderate flood,True,40,False
+4,low and slow x2,False,,False
+4,slow ramp,True,105,False
+4,device goes silent,False,,False
+5,burst+oversized,True,5,False
+5,burst only,True,5,False
+5,oversized only,True,5,False
+5,moderate flood,True,35,False
+5,low and slow x2,False,,False
+5,slow ramp,True,105,False
+5,device goes silent,False,,False
+6,burst+oversized,True,5,False
+6,burst only,True,5,False
+6,oversized only,True,5,False
+6,moderate flood,True,40,False
+6,low and slow x2,False,,False
+6,slow ramp,True,110,False
+6,device goes silent,False,,False
+7,burst+oversized,True,5,False
+7,burst only,True,5,False
+7,oversized only,True,5,False
+7,moderate flood,True,40,False
+7,low and slow x2,False,,False
+7,slow ramp,True,110,False
+7,device goes silent,False,,False
+8,burst+oversized,True,5,False
+8,burst only,True,5,False
+8,oversized only,True,5,False
+8,moderate flood,True,35,False
+8,low and slow x2,False,,False
+8,slow ramp,True,105,False
+8,device goes silent,False,,False
+9,burst+oversized,True,5,False
+9,burst only,True,5,False
+9,oversized only,True,5,False
+9,moderate flood,True,40,False
+9,low and slow x2,False,,False
+9,slow ramp,True,110,False
+9,device goes silent,False,,False
+10,burst+oversized,True,5,False
+10,burst only,True,5,False
+10,oversized only,True,5,False
+10,moderate flood,True,40,False
+10,low and slow x2,False,,False
+10,slow ramp,True,110,False
+10,device goes silent,False,,False
+11,burst+oversized,True,5,False
+11,burst only,True,5,False
+11,oversized only,True,5,False
+11,moderate flood,True,40,False
+11,low and slow x2,False,,False
+11,slow ramp,True,105,False
+11,device goes silent,False,,False
+12,burst+oversized,True,5,False
+12,burst only,True,5,False
+12,oversized only,True,5,False
+12,moderate flood,True,35,False
+12,low and slow x2,False,,False
+12,slow ramp,True,105,False
+12,device goes silent,False,,False
+13,burst+oversized,True,5,False
+13,burst only,True,5,False
+13,oversized only,True,5,False
+13,moderate flood,True,35,False
+13,low and slow x2,False,,False
+13,slow ramp,True,110,False
+13,device goes silent,False,,False
+14,burst+oversized,True,5,False
+14,burst only,True,5,False
+14,oversized only,True,5,False
+14,moderate flood,True,35,False
+14,low and slow x2,False,,False
+14,slow ramp,True,95,False
+14,device goes silent,False,,False
+15,burst+oversized,True,5,False
+15,burst only,True,5,False
+15,oversized only,True,5,False
+15,moderate flood,True,40,False
+15,low and slow x2,False,,False
+15,slow ramp,True,105,False
+15,device goes silent,False,,False
+16,burst+oversized,True,5,False
+16,burst only,True,5,False
+16,oversized only,True,5,False
+16,moderate flood,True,40,False
+16,low and slow x2,False,,False
+16,slow ramp,True,110,False
+16,device goes silent,False,,False
+17,burst+oversized,True,5,False
+17,burst only,True,5,False
+17,oversized only,True,5,False
+17,moderate flood,True,40,False
+17,low and slow x2,False,,False
+17,slow ramp,True,110,False
+17,device goes silent,False,,False
+18,burst+oversized,True,5,False
+18,burst only,True,5,False
+18,oversized only,True,5,False
+18,moderate flood,True,40,False
+18,low and slow x2,False,,False
+18,slow ramp,True,110,False
+18,device goes silent,False,,False
+19,burst+oversized,True,5,False
+19,burst only,True,5,False
+19,oversized only,True,5,False
+19,moderate flood,True,40,False
+19,low and slow x2,False,,False
+19,slow ramp,True,105,False
+19,device goes silent,False,,False
+20,burst+oversized,True,5,False
+20,burst only,True,5,False
+20,oversized only,True,5,False
+20,moderate flood,True,35,False
+20,low and slow x2,False,,False
+20,slow ramp,True,105,False
+20,device goes silent,False,,False
+21,burst+oversized,True,5,False
+21,burst only,True,5,False
+21,oversized only,True,5,False
+21,moderate flood,True,35,False
+21,low and slow x2,False,,False
+21,slow ramp,True,105,False
+21,device goes silent,False,,False
+22,burst+oversized,True,5,False
+22,burst only,True,5,False
+22,oversized only,True,5,False
+22,moderate flood,True,40,False
+22,low and slow x2,False,,False
+22,slow ramp,True,105,False
+22,device goes silent,False,,False
+23,burst+oversized,True,5,False
+23,burst only,True,5,False
+23,oversized only,True,5,False
+23,moderate flood,True,35,False
+23,low and slow x2,False,,False
+23,slow ramp,True,110,False
+23,device goes silent,False,,False
+24,burst+oversized,True,5,False
+24,burst only,True,5,False
+24,oversized only,True,5,False
+24,moderate flood,True,35,False
+24,low and slow x2,False,,False
+24,slow ramp,True,110,False
+24,device goes silent,False,,False
+25,burst+oversized,True,5,False
+25,burst only,True,5,False
+25,oversized only,True,5,False
+25,moderate flood,True,40,False
+25,low and slow x2,False,,False
+25,slow ramp,True,95,False
+25,device goes silent,False,,False
+26,burst+oversized,True,5,False
+26,burst only,True,5,False
+26,oversized only,True,5,False
+26,moderate flood,True,35,False
+26,low and slow x2,False,,False
+26,slow ramp,True,80,False
+26,device goes silent,False,,False
+27,burst+oversized,True,5,False
+27,burst only,True,5,False
+27,oversized only,True,5,False
+27,moderate flood,True,35,False
+27,low and slow x2,False,,False
+27,slow ramp,True,110,False
+27,device goes silent,False,,False
+28,burst+oversized,True,5,False
+28,burst only,True,5,False
+28,oversized only,True,5,False
+28,moderate flood,True,35,False
+28,low and slow x2,False,,False
+28,slow ramp,True,110,False
+28,device goes silent,False,,False
+29,burst+oversized,True,5,False
+29,burst only,True,5,False
+29,oversized only,True,5,False
+29,moderate flood,True,35,False
+29,low and slow x2,False,,False
+29,slow ramp,True,110,False
+29,device goes silent,False,,False
+30,burst+oversized,True,5,False
+30,burst only,True,5,False
+30,oversized only,True,5,False
+30,moderate flood,True,35,False
+30,low and slow x2,False,,False
+30,slow ramp,True,105,False
+30,device goes silent,False,,False
+31,burst+oversized,True,5,False
+31,burst only,True,5,False
+31,oversized only,True,5,False
+31,moderate flood,True,40,False
+31,low and slow x2,False,,False
+31,slow ramp,True,110,False
+31,device goes silent,False,,False
+32,burst+oversized,True,5,False
+32,burst only,True,5,False
+32,oversized only,True,5,False
+32,moderate flood,True,35,False
+32,low and slow x2,False,,False
+32,slow ramp,True,105,False
+32,device goes silent,False,,False
+33,burst+oversized,True,5,False
+33,burst only,True,5,False
+33,oversized only,True,5,False
+33,moderate flood,True,35,False
+33,low and slow x2,False,,False
+33,slow ramp,True,110,False
+33,device goes silent,False,,False
+34,burst+oversized,True,5,False
+34,burst only,True,5,False
+34,oversized only,True,5,False
+34,moderate flood,True,35,False
+34,low and slow x2,False,,False
+34,slow ramp,True,110,False
+34,device goes silent,False,,False
+35,burst+oversized,True,5,False
+35,burst only,True,5,False
+35,oversized only,True,5,False
+35,moderate flood,True,5,False
+35,low and slow x2,True,10,False
+35,slow ramp,True,105,False
+35,device goes silent,False,,False
+36,burst+oversized,True,5,False
+36,burst only,True,5,False
+36,oversized only,True,5,False
+36,moderate flood,True,40,False
+36,low and slow x2,False,,False
+36,slow ramp,True,105,False
+36,device goes silent,False,,False
+37,burst+oversized,True,5,False
+37,burst only,True,5,False
+37,oversized only,True,5,False
+37,moderate flood,True,40,False
+37,low and slow x2,False,,False
+37,slow ramp,True,110,False
+37,device goes silent,False,,False
+38,burst+oversized,True,5,False
+38,burst only,True,5,False
+38,oversized only,True,5,False
+38,moderate flood,True,35,False
+38,low and slow x2,False,,False
+38,slow ramp,True,105,False
+38,device goes silent,False,,False
+39,burst+oversized,True,5,False
+39,burst only,True,5,False
+39,oversized only,True,5,False
+39,moderate flood,True,35,False
+39,low and slow x2,False,,False
+39,slow ramp,True,105,False
+39,device goes silent,False,,False
+40,burst+oversized,True,5,False
+40,burst only,True,5,False
+40,oversized only,True,5,False
+40,moderate flood,True,35,False
+40,low and slow x2,False,,False
+40,slow ramp,True,110,False
+40,device goes silent,False,,False
+41,burst+oversized,True,5,False
+41,burst only,True,5,False
+41,oversized only,True,5,False
+41,moderate flood,True,40,False
+41,low and slow x2,False,,False
+41,slow ramp,True,110,False
+41,device goes silent,False,,False
+42,burst+oversized,True,5,False
+42,burst only,True,5,False
+42,oversized only,True,5,False
+42,moderate flood,True,40,False
+42,low and slow x2,False,,False
+42,slow ramp,True,95,False
+42,device goes silent,True,50,False
+43,burst+oversized,True,5,False
+43,burst only,True,5,False
+43,oversized only,True,5,False
+43,moderate flood,True,35,False
+43,low and slow x2,False,,False
+43,slow ramp,True,105,False
+43,device goes silent,False,,False
+44,burst+oversized,True,5,False
+44,burst only,True,5,False
+44,oversized only,True,5,False
+44,moderate flood,True,35,False
+44,low and slow x2,False,,False
+44,slow ramp,True,105,False
+44,device goes silent,False,,False
+45,burst+oversized,True,5,False
+45,burst only,True,5,False
+45,oversized only,True,5,False
+45,moderate flood,True,35,False
+45,low and slow x2,False,,False
+45,slow ramp,True,105,False
+45,device goes silent,False,,False
+46,burst+oversized,True,5,False
+46,burst only,True,5,False
+46,oversized only,True,5,False
+46,moderate flood,True,35,False
+46,low and slow x2,False,,False
+46,slow ramp,True,105,False
+46,device goes silent,False,,False
+47,burst+oversized,True,5,False
+47,burst only,True,5,False
+47,oversized only,True,5,False
+47,moderate flood,True,40,False
+47,low and slow x2,False,,False
+47,slow ramp,True,105,False
+47,device goes silent,False,,False
+48,burst+oversized,True,5,False
+48,burst only,True,5,False
+48,oversized only,True,5,False
+48,moderate flood,True,40,False
+48,low and slow x2,False,,False
+48,slow ramp,True,110,False
+48,device goes silent,False,,False
+49,burst+oversized,True,5,False
+49,burst only,True,5,False
+49,oversized only,True,5,False
+49,moderate flood,True,35,False
+49,low and slow x2,False,,False
+49,slow ramp,True,105,False
+49,device goes silent,False,,False
